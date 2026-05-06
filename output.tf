@@ -21,3 +21,6 @@ output "ssh_command" {
 output "alb_dns" {
   value = aws_lb.alb.dns_name
 }
+output "ami" {
+  value = aws_ami_from_instance.my_ami
+}

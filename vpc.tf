@@ -40,7 +40,7 @@ resource "aws_subnet" "pub_subnets" {
   availability_zone       = var.sub_public[count.index].availability_zone
   map_public_ip_on_launch = var.sub_public[count.index].map_public_ip_on_launch
   tags = {
-    Name = var.sub_public[count.index].name
+    Name = var.sub_public[count.index].name 
   }
 }
 
